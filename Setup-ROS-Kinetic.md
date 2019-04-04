@@ -1,7 +1,37 @@
 This wiki page shows you how to install Ros Kinetic Kame and all required packages to get Erwhi robot working.
 <br>
+
 ## 1. Install Ubuntu 16.04 LTS on your Up Squared
+
 ## 2. Install kernel ppa and extra for your Up Squared
+### 2.1 Add up repository
+Open terminal and type:<br>
+`sudo add-apt-repository ppa:ubilinux/up`
+### 2.2 Remove kernel
+`sudo apt update`<br>
+`sudo apt-get autoremove --purge 'linux-.*generic'`<br>
+when asked press on ***YES*** to remove kernel.<br>
+### 2.3 Install Up kernel
+`sudo apt-get install linux-image-generic-hwe-16.04-upboard`<br>
+### 2.4 Install updates
+`sudo apt dist-upgrade -y`<br>
+and reboot:<br>
+`sudo reboot`
+### 2.5 Check your kernel
+Open terminal and type:<br>
+`uname -a`<br>
+You should see:<br>
+_Linux upsquared-UP-APL01 4.15.0-37-generic #40~upboard03-Ubuntu SMP Wed Dec 12 16:21:24 UTC 2018 x86_64 x86_64 x86_64 GNU/Linux_
+### 2.6 Install extras
+`sudo apt install upboard-extras` <br>
+then: <br>
+`sudo usermod -a -G gpio erwhi` <br>
+`sudo usermod -a -G leds erwhi` <br>
+`sudo usermod -a -G spi erwhi` <br>
+`sudo usermod -a -G i2c erwhi` <br>
+`sudo usermod -a -G dialout erwhi` <br>
+`sudo reboot`<br>
+***NOTE:*** _If you called your "user" differently please change erwhi with your user name in previous commands._
 ## 3. Install linux headers
 Open a terminal and type:<br>
 `sudo apt-get install linux-headers-4.15.0-37-generic` <br>
