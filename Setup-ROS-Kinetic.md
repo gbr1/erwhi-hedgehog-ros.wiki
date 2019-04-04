@@ -1,0 +1,1 @@
+This wiki page shows you how to install Ros Kinetic Kame and all required packages to get Erwhi robot working.
