@@ -1,8 +1,11 @@
 This wiki page shows you how to install Ros Kinetic Kame and all required packages to get Erwhi robot working.
-<br>
 
-## 1. Install Ubuntu 16.04 LTS on your Up Squared
-
+## 1. Install Ubuntu 16.04 LTS on your Up Squared
+On your pc downlaod: <br>
+[http://releases.ubuntu.com/16.04/ubuntu-16.04.5-desktop-amd64.iso](http://releases.ubuntu.com/16.04/ubuntu-16.04.5-desktop-amd64.iso) <br>
+Then using [etcher.io](https://etcher.io) flash a usb pendrive.<br>
+Connect your bootable usb pendrive to Erwhi UP Squared and turn on your UP.<br>
+***Note:*** _During installation use " **erwhi** " as user name and " **erwhi-robot** " as pc name to use all_ tutorials in copy and paste way.
 ## 2. Install kernel ppa and extra for your Up Squared
 ### 2.1 Add up repository
 Open terminal and type:<br>
@@ -37,6 +40,19 @@ Open a terminal and type:<br>
 `sudo apt-get install linux-headers-4.15.0-37-generic` <br>
 `sudo ln -s /usr/src/linux-headers-4.15.0-37-generic/ /lib/modules/4.15.0-37-generic/build` <br>
 ## 4. Install librealsense2
+In your terminal type: <br>
+`sudo apt-key adv --keyserver keys.gnupg.net --recv-key C8B3A55A6F3EFCDE || sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-key C8B3A55A6F3EFCDE` <br>
+`sudo add-apt-repository "deb http://realsense-hw-public.s3.amazonaws.com/Debian/apt-repo xenial main" -u` <br>
+So you added Intel Realsense repository.<br>
+Now install this packages: <br>
+`sudo apt-get install librealsense2-dkms` <br>
+`sudo apt-get install librealsense2-utils` <br>
+`sudo apt-get install librealsense2-dev` <br>
+`sudo apt-get install librealsense2-dbg` <br>
+To test your installation type:<br>
+`modinfo uvcvideo | grep "version:"`<br>
+in results **realsense** word should appear.<br>
+By typing `realsense-viewer`, realsense environmnent will be opened and you can check if your D435 works correctly. <br>
 ## 5. Install ROS Kinetic Kame
 ### 5.1 Configure your Ubuntu repositories
 Configure your Ubuntu repositories to allow ***restricted***, ***universe***, and ***multiverse***. <br>
