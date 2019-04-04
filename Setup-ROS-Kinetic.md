@@ -51,9 +51,13 @@ Close your terminal to be these modifications effective.
 ## 7. Clone repositories
 Open terminal and just type:<br>
 `cd ~/catkin_ws/src`<br>
+Clone Erwhi packages:<br>
 `git clone https://github.com/gbr1/erwhi-hedgehog-ros.git`<br>
+Clone Sengi packages:<br>
 `git clone https://github.com/gbr1/sengi_ros.git`<br>
+Clone Imu packages:<br>
 `git clone https://github.com/gbr1/bosch_imu_driver.git`<br>
+Clone Intel Realsense packages:<br>
 `git clone https://github.com/intel-ros/realsense.git` <br>
 ## 8. Make and install
 Now:<br>
