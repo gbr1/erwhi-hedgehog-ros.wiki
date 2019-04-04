@@ -1,5 +1,5 @@
 This wiki page shows you how to install Ros Kinetic Kame and all required packages to get Erwhi robot working.
-
+<br>
 ## 1. Install Ubuntu 16.04 LTS on your Up Squared
 ## 2. Install kernel ppa and extra for your Up Squared
 ## 3. Install linux headers
