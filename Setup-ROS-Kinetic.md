@@ -8,6 +8,7 @@ Open a terminal and type:<br>
 `sudo ln -s /usr/src/linux-headers-4.15.0-37-generic/ /lib/modules/4.15.0-37-generic/build` <br>
 ## 4. Install librealsense2
 ## 5. Install ROS Kinetic Kame
+5.1 Configure your Ubuntu repositories to allow "restricted," "universe," and "multiverse."
 ## 6. Create a workspace
 ## 7. Clone repositories
 ## 8. Make and install
