@@ -45,12 +45,8 @@ Open a new terminal and type: <br>
 `catkin_make`<br>
 Your workspace is ***catkin_ws*** and you must put all source files in ***~/catwin_ws/src*** <br>
 Now you should add to ***.bashrc*** your development folder: <br>
-`cd ~/`<br>
-`sudo nano .bashrc`<br>
-nano editor will open in terminal.<br>
-At the end of file type or paste (shift+ctrl+v): <br>
-`source ~/catkin_ws/devel/setup.bash`<br>
-close nano saving modifications (ctrl+x and -> y -> enter) <br>
+`echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc`<br>
+`source ~/.bashrc`<br>
 Close your terminal to be these modifications effective.
 ## 7. Clone repositories
 Open terminal and just type:<br>
