@@ -13,10 +13,11 @@ Open terminal and type:<br>
 ### 2.2 Remove kernel
 `sudo apt update`<br>
 `sudo apt-get autoremove --purge 'linux-.*generic'`<br>
-when asked press on ***YES*** to remove kernel.<br>
+when asked "abort removing kernel" switch to ***NO*** and remove kernel.<br>
 ### 2.3 Install Up kernel
 `sudo apt-get install linux-image-generic-hwe-16.04-upboard`<br>
 ### 2.4 Install updates
+***NOTE***: _don't upgrade to Ubuntu 18.04_<br>
 `sudo apt dist-upgrade -y`<br>
 and reboot:<br>
 `sudo reboot`
