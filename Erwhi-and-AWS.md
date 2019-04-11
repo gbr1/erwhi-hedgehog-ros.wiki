@@ -1,4 +1,4 @@
 Here you can find documentation and tutorials on how to use AWS and Erwhi.
 
-* [Setup AWS for Erwhi simulation]()
+* [Setup AWS for Erwhi simulation](https://github.com/gbr1/erwhi-hedgehog-ros/wiki/Setup-AWS-for-Erwhi-Simulation)
 * [Simulate Erwhi on AWS RoboMaker]()
