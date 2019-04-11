@@ -65,5 +65,13 @@ and in **launch file**:
 10. **Review** your simulation job, then press **Create**
 11. Wait for green **running** label
 # 8. Play with Erwhi in Gazebo
-You can use same [tutorial]() for standard Gazebo.
+You can use same [tutorial]() for standard Gazebo or simply:
+* open **gazebo** with a double-click
+![aws_gazebo_screenshot](https://user-images.githubusercontent.com/9216366/55979208-ed22b980-5c91-11e9-8cd4-c21092933211.png)
+* open **rviz** with a double-click
+* in rviz add **RobotModel** and **MapCloud**
+* using **2D Nav Goal** Erwhi will reach a position
+![aws_rviz_screenshot](https://user-images.githubusercontent.com/9216366/55979277-13485980-5c92-11e9-9bb4-bab9c0f08d85.png)
+* to run autonomous navigation open **terminal** with a double-click and type:<br>
+`roslaunch erwhi_navigation explore.launch`<br>
 
