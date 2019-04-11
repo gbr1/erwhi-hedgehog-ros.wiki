@@ -64,4 +64,6 @@ and in **launch file**:
 9. Press **Next**
 10. **Review** your simulation job, then press **Create**
 11. Wait for green **running** label
+# 8. Play with Erwhi in Gazebo
+You can use same [tutorial]() for standard Gazebo.
 
