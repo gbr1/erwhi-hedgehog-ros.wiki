@@ -26,11 +26,11 @@ If you have done all these steps you can proceed.<br>
 `git clone https://github.com/intel-ros/realsense.git`<br>
 # 3. Build Erwhi workspace
 1. **update** ros dependencies typing:<br>
+`cd ..`<br>
 `rosdep update`<br>
 2. **install all dependencies** required to build Erwhi workspace:<br>
 `rosdep install --from-paths src --ignore-src -r -y`<br>
 3. build:<br>
-`cd ..`<br>
 `colcon build`<br>
 4. source environment:<br>
 `source install/setup.sh`<br>
