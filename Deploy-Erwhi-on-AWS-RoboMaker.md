@@ -56,5 +56,6 @@ and in **launch file**:<br>
 `bringup.launch`<br>
 5. Press **Create**
 # 7. Your application is deployed
-
+* You will see **inProgress** status
+* If you go in Robots and click on **erwhi** you will see percentage of deployment
 
