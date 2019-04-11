@@ -1,7 +1,7 @@
 # 1. Create S3 buckets
 1. Go to [console.aws.amazon.com/s3](https://console.aws.amazon.com/s3)
 2. Press on **+ Create bucket**
-3. **Name it** with a unique name (e.g. _erwhi-source_), choose a **Region** and press **next**
+3. Give a **unique name** (e.g. _erwhi-source_), choose a **Region** and press **next**
 4. Choose your settings basing on your requirements and press **next**
 5. If you want your S3 Bucket private, **check all marks** and "**Do not grant ...**".  Then press **next**
 6. Review if everything is ok! Then press **Create bucket**
