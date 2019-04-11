@@ -107,4 +107,5 @@ and paste in **JSON** tab<br>
 }
 ```
 # 4. Next
-Your AWS account has all you need to simulate Erwhi.
+Your AWS account has all you need to simulate Erwhi.<br>
+Now you can go to [next step](https://github.com/gbr1/erwhi-hedgehog-ros/wiki/Simulate-Erwhi-on-AWS-RoboMaker).
