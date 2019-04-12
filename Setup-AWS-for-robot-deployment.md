@@ -26,7 +26,7 @@
     ]
 }
 ```
-Then paste in **JSON** tab.
+Then paste in **JSON** tab.<br>
 4. Press on **Review policy**, then give a name (e.g. _erwhi-greengrass-deploy_) and press on **Create policy**
 # 2. Create a role for robot deployment
 1. Click on **roles**, then press on **Create role**
