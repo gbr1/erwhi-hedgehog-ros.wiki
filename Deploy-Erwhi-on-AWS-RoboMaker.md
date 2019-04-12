@@ -30,7 +30,7 @@ and then **reboot**:<br>
 `sudo reboot`<br>
 # 3. Start Greengrass
 1. When your Erwhi robot is turned on, open **terminal**:<br>
-`cd /greengrass/gcc/core`<br>
+`cd /greengrass/ggc/core`<br>
 `sudo ./greengrassd start`<br>
 ***NOTE***: if an error occur you can use **greengrass checker**
 2. Now you Erwhi robot is connected to AWS Greengrass.
