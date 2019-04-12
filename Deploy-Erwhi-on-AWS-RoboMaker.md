@@ -21,11 +21,11 @@
 last command download a file called **root.ca.pem**, you can check if this file is not empty typing:<br>
 `cat root.ca.pem`
 7. Create a gcc_user on Erwhi robot, so open **terminal**:<br>
-`sudo adduser --system gcc_user`<br>
-`sudo addgroup --system gcc_group`<br>
-`sudo usermod -a -G dialout gcc_user`<br>
-`sudo usermod -a -G leds gcc_user`<br>
-`sudo usermod -a -G video gcc_user`<br>
+`sudo adduser --system ggc_user`<br>
+`sudo addgroup --system ggc_group`<br>
+`sudo usermod -a -G dialout ggc_user`<br>
+`sudo usermod -a -G leds ggc_user`<br>
+`sudo usermod -a -G video ggc_user`<br>
 and then **reboot**:<br>
 `sudo reboot`<br>
 # 3. Start Greengrass
