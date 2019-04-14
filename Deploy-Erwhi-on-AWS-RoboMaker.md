@@ -30,12 +30,10 @@ last command download a file called **root.ca.pem**, you can check if this file 
 `cd /etc/udev/rules.d`<br>
 then:<br>
 `sudo nano 50-myusb.rules`<br>
-and write:
-```
-KERNEL=="ttyUSB[0-9]*",MODE="0666"
-KERNEL=="ttyACM[0-9]*",MODE="0666"
-```
-**save** and **close** nano (_CTRL+X_ and _Y+ENTER_)
+and write:<br>
+`KERNEL=="ttyUSB[0-9]*",MODE="0666"`<br>
+`KERNEL=="ttyACM[0-9]*",MODE="0666"`<br>
+**save** and **close** nano (_CTRL+X_ and _Y+ENTER_)<br>
 9. **Reboot**:<br>
 `sudo reboot`
 # 3. Start Greengrass
