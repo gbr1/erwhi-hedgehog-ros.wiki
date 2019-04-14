@@ -25,10 +25,8 @@ last command download a file called **root.ca.pem**, you can check if this file 
 `sudo addgroup --system ggc_group`<br>
 `sudo usermod -a -G dialout ggc_user`<br>
 `sudo usermod -a -G leds ggc_user`<br>
-`sudo usermod -a -G video ggc_user`<br>
-and then **reboot**:<br>
-`sudo reboot`<br>
-8. Now create **udev rules**:<br>
+`sudo usermod -a -G video ggc_user`
+8. Create **udev rules**:<br>
 `cd /etc/udev/rules.d`<br>
 then:<br>
 `sudo nano 50-myusb.rules`<br>
@@ -38,6 +36,8 @@ KERNEL=="ttyUSB[0-9]*",MODE="0666"
 KERNEL=="ttyACM[0-9]*",MODE="0666"
 ```
 **save** and **close** nano (_CTRL+X_ and _Y+ENTER_)
+9. **Reboot**:<br>
+`sudo reboot`
 # 3. Start Greengrass
 1. When your Erwhi robot is turned on, open **terminal**:<br>
 `cd /greengrass/ggc/core`<br>
