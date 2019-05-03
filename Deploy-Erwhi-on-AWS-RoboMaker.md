@@ -51,7 +51,7 @@ and write:<br>
 1. Click on **Robot applications** and press **Create robot application**
 2. Give a name (e.g. _erwhi-app_) and select **ROS** and **Kinetic**
 3. Add **X86_64 source file** like in simulation application:<br>
-`s3://bucket-source/erwhi.tar.gz`<br>
+`s3://bucket-source/erwhi.tar`<br>
 ***NOTE***: change **bucket-source** with the name of your bucket.
 4. Press **Create**
 # 6. Deploy your application
