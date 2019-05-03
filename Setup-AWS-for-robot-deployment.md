@@ -56,4 +56,4 @@ Then paste in **JSON** tab.<br>
 and press **Update Trust Policy**<br>
 8. Next step
 Now you are ready to create your robot in RoboMaker.<br>
-Go to [next]() page.
+Go to [next](https://github.com/gbr1/erwhi-hedgehog-ros/wiki/Deploy-Erwhi-on-AWS-RoboMaker) page.
