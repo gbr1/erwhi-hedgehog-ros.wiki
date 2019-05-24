@@ -2,7 +2,7 @@ Check steps in this [wiki](https://github.com/gbr1/erwhi-hedgehog-ros/wiki/Setup
 If you have done all these steps you can proceed.<br>
 
 # 1. Create a Development Environment
-1. Go to [AWS RoboMaker](console.aws.amazon.com/robomaker).
+1. Go to [AWS RoboMaker](https://console.aws.amazon.com/robomaker).
 2. Check if your **region** is correct.
 3. Click on "**Development environments**"
 4. Click on **Create environment**
