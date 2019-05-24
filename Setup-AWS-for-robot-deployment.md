@@ -1,5 +1,5 @@
 # 1. Create a policy
-1. Go to [IAM console](console.aws.amazon.com/iam) and click on **policies**
+1. Go to [IAM console](https://console.aws.amazon.com/iam) and click on **policies**
 2. Press on **Create policy** and select **JSON** tab.
 3. **Edit** _bucket-source_ with your bucket's name this JSON:
 ```
