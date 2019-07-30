@@ -65,7 +65,7 @@ and in **launch file**:
 10. **Review** your simulation job, then press **Create**
 11. Wait for green **running** label
 # 8. Play with Erwhi in Gazebo
-You can use same [tutorial]() for standard Gazebo or simply:
+You can use same [tutorial](https://github.com/gbr1/erwhi-hedgehog-ros/wiki/Erwhi-and-Gazebo) for standard Gazebo or simply:
 * open **gazebo** with a double-click
 ![aws_gazebo_screenshot](https://user-images.githubusercontent.com/9216366/55979208-ed22b980-5c91-11e9-8cd4-c21092933211.png)
 * open **rviz** with a double-click
