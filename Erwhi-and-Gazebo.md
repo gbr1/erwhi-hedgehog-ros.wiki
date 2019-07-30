@@ -1,0 +1,1 @@
+Check this [youtube video](https://www.youtube.com/watch?v=R5mXczDg0mo&feature=youtu.be) to learn how to use Erwhi in Gazebo.
